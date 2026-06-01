@@ -1,0 +1,1 @@
+Halo! Ini adalah file pertama di proyek ini. Mari mulai belajar koding bareng Alice!
